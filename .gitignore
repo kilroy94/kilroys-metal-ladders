@@ -1,0 +1,30 @@
+# .NET build output
+**/bin/
+**/obj/
+Releases/
+
+# IDE and user-specific state
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.rsuser
+*.DotSettings.user
+
+# Local Codex/agent state
+.agents/
+.codex/
+
+# Logs, temporary files, and packaged releases
+*.log
+*.tmp
+*.zip
+*.bak
+* - Copy.json
+*~
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini

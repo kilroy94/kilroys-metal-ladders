@@ -1,0 +1,42 @@
+{
+  "ingredient": {
+    "type": "item",
+    "code": "game:ingot-*",
+    "name": "metal",
+    "allowedVariants": [
+      "copper",
+      "gold",
+      "silver",
+      "tinbronze",
+      "bismuthbronze",
+      "blackbronze",
+      "brass",
+      "iron",
+      "meteoriciron",
+      "steel"
+    ]
+  },
+  "pattern": [
+    [
+      "#######",
+      "#######",
+      "_______",
+      "#######",
+      "#######"
+    ],
+    [
+      "#_____#",
+      "#_____#",
+      "_______",
+      "#_____#",
+      "#_____#"
+    ]
+  ],
+  "name": "Metal ladder",
+  "code": "metalladder-{metal}",
+  "output": {
+    "type": "block",
+    "code": "metalladder-{metal}-north",
+    "stacksize": 3
+  }
+}
