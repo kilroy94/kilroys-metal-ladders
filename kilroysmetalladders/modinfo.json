@@ -2,13 +2,13 @@
     "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
     "type": "Code",
     "modid": "kilroysmetalladders",
-    "name": "kilroysmetalladders",
+    "name": "Kilroy's Metal Ladders",
     "authors": [
-        "Unknown"
+        "Kilroy"
     ],
-    "description": "To be added",
+    "description": "Adds metal ladders to the game.",
     "version": "1.0.0",
     "dependencies": {
-        "game": "1.21.0"
+        "game": "1.22.3"
     }
 }
